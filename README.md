@@ -1,16 +1,16 @@
-## Hi there 👋
+# Greetings, I'm ScottPKim794
 
-<!--
-**ScottPKim794/ScottPKim794** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer · Swift & iOS
 
-Here are some ideas to get you started:
+> Hello! I'm a game developer. Loves football and tennis. 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learning Russian
+- 🧪 Exploring clean code
+- 🔨 Building a Rust rewrite of something
+- Enjoys tabletop RPGs and game dev
+- A firm believer in good documentation
+- 🌱 Learning Dutch and Czech
+- 🔭 Currently building a bot for personal use
+- 💬 Ask me about databases
+
+_Feel free to reach out if something here resonates._
